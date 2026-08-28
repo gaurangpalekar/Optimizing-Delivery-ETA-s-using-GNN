@@ -1,0 +1,7 @@
+dist_bin,route_type,n,mean_transit_min,median_wallclock_min,mean_dwell_min
+15-30km,Carting,2190,51.5,147.0,142.2
+15-30km,FTL,9196,42.1,182.0,341.5
+30-60km,Carting,675,116.7,114.0,71.3
+30-60km,FTL,3715,65.9,198.0,379.6
+60-150km,Carting,263,181.7,174.0,66.2
+60-150km,FTL,762,246.2,191.0,110.0

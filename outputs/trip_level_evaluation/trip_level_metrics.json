@@ -1,0 +1,13 @@
+{
+  "n_trips_evaluated": 2346,
+  "n_trips_dropped_straddling_boundary": 95,
+  "method": "predicted ETA = sum(predicted leg transit time) + sum(source hub's historical average dwell); actual ETA = sum(real wall-clock leg duration)",
+  "trip_level_mae_minutes": 269.75,
+  "trip_level_rmse_minutes": 532.26,
+  "trip_level_pct_within_15pct": 0.2613,
+  "for_reference_leg_level_transit_only": {
+    "mae_minutes": 20.32,
+    "pct_within_15pct": 0.2554,
+    "note": "leg-level, transit-only metric from Step 1 -- shown for comparison; NOT the metric the brief asks for."
+  }
+}

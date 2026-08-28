@@ -1,0 +1,17 @@
+{
+  "cutoff_date": "2018-09-29",
+  "n_train": 21968,
+  "n_test": 4401,
+  "architecture": "2-layer GraphSAGE (mean aggregator), hidden=32, linear head, trained on log1p target",
+  "graphsage_model": {
+    "mae_minutes": 21.11,
+    "rmse_minutes": 77.53,
+    "pct_within_15pct": 0.2977
+  },
+  "graphsage_embeddings_plus_gbm": {
+    "mae_minutes": 17.13,
+    "rmse_minutes": 52.73,
+    "pct_within_15pct": 0.3045,
+    "note": "SAGE embeddings fed into the same GBM/head used in Steps 1 and 3, so this isolates embedding quality from head architecture."
+  }
+}

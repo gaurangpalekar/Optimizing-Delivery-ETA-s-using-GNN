@@ -1,0 +1,16 @@
+{
+  "cutoff_date": "2018-09-29",
+  "n_train": 21968,
+  "n_test": 4401,
+  "architecture": "2-layer SAGEConv (mean aggr), hidden=32, MLP head, log1p target, dropout=0.2",
+  "graphsage_pyg": {
+    "mae_minutes": 20.43,
+    "rmse_minutes": 80.44,
+    "pct_within_15pct": 0.3354
+  },
+  "graphsage_embeddings_plus_gbm": {
+    "mae_minutes": 17.65,
+    "rmse_minutes": 55.01,
+    "pct_within_15pct": 0.307
+  }
+}

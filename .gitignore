@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Editor
+.vscode/
+.idea/
+
+# Matplotlib font cache (machine-specific, safe to regenerate)
+.mplconfig/
+
+# --- Large data files ---
+# delivery_data.csv is ~54MB and DP.html is ~11MB. Both are under GitHub's
+# 100MB hard limit and will push, but if you'd rather keep the repo light
+# (faster clones, no size warnings), uncomment the lines below and use
+# Git LFS instead: https://git-lfs.com/
+#   git lfs track "data/raw/*.csv"
+#   git lfs track "docs/*.html"
+#
+# data/raw/delivery_data.csv
+# docs/data_profile_report.html

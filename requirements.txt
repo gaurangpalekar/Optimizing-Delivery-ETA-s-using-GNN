@@ -1,0 +1,13 @@
+# Core (required by every step except step4_graphsage_pyg.py)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.4
+networkx>=3.0
+matplotlib>=3.7
+
+# Optional -- only required for step4_graphsage_pyg.py.
+# step4_graphsage_numpy.py implements the same model from scratch and needs
+# nothing beyond the core dependencies above.
+# torch>=2.1
+# torch_geometric>=2.4

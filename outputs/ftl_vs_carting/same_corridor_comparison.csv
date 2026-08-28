@@ -1,0 +1,3 @@
+route_type,n,mean_transit_min,mean_wallclock_min,mean_dwell_min,mean_distance_km
+Carting,54,96.1,215.2,119.1,36.7
+FTL,236,47.4,257.2,209.7,28.4

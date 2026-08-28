@@ -1,0 +1,25 @@
+{
+  "cutoff_date": "2018-09-29",
+  "n_train": 21968,
+  "n_test": 4401,
+  "pct_test_legs_with_unseen_node": 0.0214,
+  "node2vec_gbm_model": {
+    "mae_minutes": 18.0,
+    "rmse_minutes": 55.48,
+    "pct_within_15pct": 0.2724
+  },
+  "node2vec_gbm_model_seen_nodes_only": {
+    "mae_minutes": 17.75,
+    "pct_within_15pct": 0.273
+  },
+  "step1_baseline_for_comparison": {
+    "mae_minutes": 20.32,
+    "rmse_minutes": 66.26,
+    "pct_within_15pct": 0.2554
+  },
+  "improvement_vs_baseline": {
+    "mae_reduction_minutes": 2.32,
+    "mae_reduction_pct": 0.114,
+    "acc15_gain_pp": 1.7
+  }
+}

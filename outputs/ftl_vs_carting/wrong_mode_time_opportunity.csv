@@ -1,0 +1,4 @@
+dist_bin,carting_median_wallclock_min,ftl_legs,ftl_legs_over_20pct_slower_than_carting_median,pct_of_ftl_legs,total_excess_hours_if_matched_to_carting_median
+15-30km,147.0,9196,4690,0.51,40186.0
+30-60km,114.0,3715,2341,0.63,21114.7
+60-150km,174.0,762,348,0.457,2582.8

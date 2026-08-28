@@ -1,0 +1,14 @@
+{
+  "cutoff_date": "2018-09-29",
+  "n_train": 21968,
+  "n_test": 4401,
+  "baseline_model": {
+    "mae_minutes": 20.32,
+    "rmse_minutes": 66.26,
+    "pct_within_15pct": 0.2554
+  },
+  "raw_osrm_reference": {
+    "mae_minutes": 29.51,
+    "pct_within_15pct": 0.0977
+  }
+}

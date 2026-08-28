@@ -1,0 +1,16 @@
+{
+  "total_legs": 26369,
+  "overlap_zone_km": [
+    15,
+    150
+  ],
+  "overlap_zone_legs": 16801,
+  "overlap_zone_pct_of_all_legs": 0.6371,
+  "overlap_zone_unique_corridors": 2390,
+  "overlap_zone_legs_by_mode": {
+    "FTL": 13673,
+    "Carting": 3128
+  },
+  "true_both_mode_corridors": 16,
+  "legs_on_true_both_mode_corridors": 290
+}

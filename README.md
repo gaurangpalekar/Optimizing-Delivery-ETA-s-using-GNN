@@ -8,6 +8,10 @@ For the full technical narrative (why each decision was made, what the data qual
 
 ---
 
+## Contribution
+
+Analysis and documentation support for the delivery ETA optimization study.
+
 ## Results
 
 All models predict leg-level transit time, using an identical feature set and an identical temporal train/test split (train through 29 Sep 2018, test after), so the comparison isolates the effect of adding graph structure.
